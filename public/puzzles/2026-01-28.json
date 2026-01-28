@@ -1,0 +1,24 @@
+{
+  "date": "2026-01-28",
+  "puzzleNumber": 1,
+  "puzzles": [
+    {
+      "length": 5,
+      "answer": "CATCH",
+      "visibleLetters": ["C", "A", "T"],
+      "hiddenCount": 2
+    },
+    {
+      "length": 6,
+      "answer": "PLANTS",
+      "visibleLetters": ["P", "L", "A", "N"],
+      "hiddenCount": 2
+    },
+    {
+      "length": 7,
+      "answer": "STARTED",
+      "visibleLetters": ["T", "R", "A", "S"],
+      "hiddenCount": 3
+    }
+  ]
+}

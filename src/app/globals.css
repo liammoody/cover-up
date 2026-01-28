@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-surface: #1a1a2e;
+  --color-surface-raised: #25253e;
+  --color-accent: #e2b714;
+  --color-silver: #a0a0b0;
+  --color-bronze: #cd7f32;
+  --color-correct: #538d4e;
+  --color-blank: #3a3a5c;
+  --color-muted: #888899;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-surface);
+  color: #ffffff;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-4px); }
+  20%, 40%, 60%, 80% { transform: translateX(4px); }
+}
+
+@keyframes flip-in {
+  0% { transform: rotateX(0deg); }
+  50% { transform: rotateX(90deg); }
+  100% { transform: rotateX(0deg); }
+}
+
+.animate-shake {
+  animation: shake 0.4s ease-in-out;
+}
+
+.animate-flip {
+  animation: flip-in 0.4s ease-in-out;
+}

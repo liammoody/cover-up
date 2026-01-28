@@ -1,0 +1,24 @@
+{
+  "date": "2026-01-29",
+  "puzzleNumber": 2,
+  "puzzles": [
+    {
+      "length": 5,
+      "answer": "BRAVE",
+      "visibleLetters": ["B", "R", "A"],
+      "hiddenCount": 2
+    },
+    {
+      "length": 6,
+      "answer": "CASTLE",
+      "visibleLetters": ["C", "A", "T", "L"],
+      "hiddenCount": 2
+    },
+    {
+      "length": 7,
+      "answer": "BLANKET",
+      "visibleLetters": ["B", "L", "A", "K"],
+      "hiddenCount": 3
+    }
+  ]
+}

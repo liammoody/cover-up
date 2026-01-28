@@ -1,0 +1,24 @@
+{
+  "date": "2026-01-30",
+  "puzzleNumber": 3,
+  "puzzles": [
+    {
+      "length": 5,
+      "answer": "SMILE",
+      "visibleLetters": ["S", "M", "L"],
+      "hiddenCount": 2
+    },
+    {
+      "length": 6,
+      "answer": "GARDEN",
+      "visibleLetters": ["G", "R", "D", "N"],
+      "hiddenCount": 2
+    },
+    {
+      "length": 7,
+      "answer": "PROBLEM",
+      "visibleLetters": ["P", "R", "B", "L"],
+      "hiddenCount": 3
+    }
+  ]
+}
